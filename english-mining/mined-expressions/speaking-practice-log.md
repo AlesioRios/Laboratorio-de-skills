@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 11/22/2026
+- empty promise
+- go under
+- on the brink of
+- stand for
+- top spot
+
 ## 11/12/2026
 - go for (something/it)
 - hands down

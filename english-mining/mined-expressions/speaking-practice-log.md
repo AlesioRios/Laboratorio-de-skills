@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/02/2026
+- empty promise
+- go under
+- on the brink of
+- stand for
+- top spot
+
 ## 11/30/2026
 - a little tipsy
 - go for (something/it)

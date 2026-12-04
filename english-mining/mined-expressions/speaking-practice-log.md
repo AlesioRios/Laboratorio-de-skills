@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/04/2026
+- go under
+- sabotage
+- top spot
+- a little tipsy
+- stand for
+
 ## 12/03/2026
 - go for (something/it)
 - sabotage

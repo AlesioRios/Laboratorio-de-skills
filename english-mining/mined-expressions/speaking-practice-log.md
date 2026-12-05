@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/05/2026
+- empty promise
+- go for (something/it)
+- hands down
+- on the brink of
+- throw something out there
+
 ## 12/04/2026
 - go under
 - sabotage

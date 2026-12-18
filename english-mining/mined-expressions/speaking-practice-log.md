@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/18/2026
+- stand for
+- go under
+- on the brink of
+- a little tipsy
+- sabotage
+
 ## 12/17/2026
 - empty promise
 - go under

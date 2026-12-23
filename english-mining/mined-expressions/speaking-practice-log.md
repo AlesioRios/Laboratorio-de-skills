@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/23/2026
+- empty promise
+- go for (something/it)
+- hands down
+- top spot
+- throw something out there
+
 ## 12/18/2026
 - stand for
 - go under

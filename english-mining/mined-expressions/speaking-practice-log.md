@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/26/2026
+- go for (something/it)
+- hands down
+- sabotage
+- top spot
+- a little tipsy
+
 ## 12/25/2026
 - on the brink of
 - go for (something/it)

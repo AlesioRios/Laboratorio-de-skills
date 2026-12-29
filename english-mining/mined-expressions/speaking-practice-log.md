@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/29/2026
+- go under
+- throw something out there
+- hands down
+- a little tipsy
+- on the brink of
+
 ## 12/27/2026
 - empty promise
 - go under

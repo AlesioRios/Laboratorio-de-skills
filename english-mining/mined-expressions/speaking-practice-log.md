@@ -1,5 +1,12 @@
 # Speaking Practice Log
 
+## 12/30/2026
+- sabotage
+- top spot
+- empty promise
+- go for (something/it)
+- stand for
+
 ## 12/29/2026
 - go under
 - throw something out there
